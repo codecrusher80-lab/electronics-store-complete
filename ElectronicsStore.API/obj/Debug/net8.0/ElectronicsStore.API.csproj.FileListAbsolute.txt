@@ -1,0 +1,7 @@
+/home/user/electronics-store-fullstack/ElectronicsStore.API/obj/Debug/net8.0/ElectronicsStore.API.csproj.AssemblyReference.cache
+/home/user/electronics-store-fullstack/ElectronicsStore.API/obj/Debug/net8.0/ElectronicsStore.API.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/electronics-store-fullstack/ElectronicsStore.API/obj/Debug/net8.0/ElectronicsStore.API.AssemblyInfoInputs.cache
+/home/user/electronics-store-fullstack/ElectronicsStore.API/obj/Debug/net8.0/ElectronicsStore.API.AssemblyInfo.cs
+/home/user/electronics-store-fullstack/ElectronicsStore.API/obj/Debug/net8.0/ElectronicsStore.API.csproj.CoreCompileInputs.cache
+/home/user/electronics-store-fullstack/ElectronicsStore.API/obj/Debug/net8.0/ElectronicsStore.API.MvcApplicationPartsAssemblyInfo.cs
+/home/user/electronics-store-fullstack/ElectronicsStore.API/obj/Debug/net8.0/ElectronicsStore.API.MvcApplicationPartsAssemblyInfo.cache
