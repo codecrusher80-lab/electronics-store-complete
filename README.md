@@ -1,12 +1,32 @@
-# Electronics Store - Complete E-commerce API
+# Electronics Store - Complete E-commerce Platform
 
 ## Project Overview
-- **Name**: Electronics Store API
-- **Goal**: Comprehensive e-commerce platform for electronics with advanced security features, admin panel, Indian Rupee currency support, and full CRUD operations
-- **Framework**: .NET Core 8.0 Web API with Entity Framework Core
+- **Name**: Electronics Store - Full Stack E-commerce Platform
+- **Goal**: Comprehensive e-commerce solution for electronics with advanced security features, admin panel, Indian Rupee currency support, and full CRUD operations
+- **Architecture**: Microservices-ready with separate backend API and frontend applications
+- **Backend**: .NET Core 8.0 Web API with Entity Framework Core
 - **Database**: SQL Server with Entity Framework migrations
 - **Authentication**: JWT Bearer with ASP.NET Core Identity
 - **Currency**: Indian Rupee (₹) with proper formatting throughout
+
+## 📁 Repository Structure
+
+```
+electronics-store-complete/
+├── 📁 electronics-store-backend/     # .NET Core 8.0 Web API
+│   └── 📁 ElectronicsStore.API/        # Main API Project
+│       ├── 📁 Controllers/             # API Controllers (Auth, Products, Orders, Categories)
+│       ├── 📁 Models/                  # Entity Models with Relationships
+│       ├── 📁 DTOs/                    # Data Transfer Objects with Validation
+│       ├── 📁 Services/                # Business Logic Layer
+│       ├── 📁 Data/                    # Entity Framework Core Context
+│       └── 📄 Program.cs               # Application Configuration
+├── 📁 electronics-store-frontend/     # Frontend Applications (Future)
+│   ├── 📁 admin-dashboard/             # Admin Panel (React/Next.js)
+│   ├── 📁 customer-app/               # Customer Interface (React/Vue)
+│   └── 📁 mobile-app/                 # Mobile Application (React Native/Flutter)
+└── 📄 README.md                       # Project Overview & Documentation
+```
 
 ## 🔥 Key Features
 
@@ -116,34 +136,36 @@
 - **JWT Configuration**: Secure token generation with proper claims
 - **Exception Handling**: Global middleware for error management
 
-### Project Structure
-```
-ElectronicsStore.API/
-├── Controllers/           # API Controllers
-│   ├── AuthController.cs     # Authentication endpoints
-│   ├── ProductsController.cs # Product management
-│   ├── OrdersController.cs   # Order management
-│   └── CategoriesController.cs # Category management
-├── Models/               # Entity Models
-│   ├── ApplicationUser.cs    # Extended Identity user
-│   ├── Product.cs           # Product entity
-│   ├── Category.cs          # Category entity
-│   └── Order.cs            # Order entity
-├── DTOs/                # Data Transfer Objects
-│   ├── AuthDTOs.cs         # Authentication DTOs
-│   ├── ProductDTOs.cs      # Product DTOs
-│   ├── OrderDTOs.cs        # Order DTOs
-│   ├── CategoryDTOs.cs     # Category DTOs
-│   └── CommonDTOs.cs       # Shared DTOs
-├── Services/            # Business Logic
-│   ├── IAuthService.cs     # Auth service interface
-│   ├── AuthService.cs      # Auth implementation
-│   └── ...                # Other service interfaces/implementations
-├── Data/               # Database Context
-│   └── ApplicationDbContext.cs # EF Core context
-├── Middleware/         # Custom Middleware
-└── Program.cs         # Application startup
-```
+## 🚀 Backend API (electronics-store-backend/)
+
+**Complete .NET Core 8.0 Web API** with enterprise-grade features:
+- ✅ JWT Authentication & Role-based Authorization
+- ✅ Advanced Security (Rate Limiting, Input Validation, CSRF/XSS Protection)
+- ✅ Indian Market Focus (₹ Currency, Indian Address Format, Timezone)
+- ✅ Comprehensive API Controllers (Auth, Products, Orders, Categories)
+- ✅ Entity Framework Core with SQL Server
+- ✅ Swagger/OpenAPI Documentation
+- ✅ Structured Logging with Serilog
+- ✅ Production-ready Configuration
+
+**📖 Backend Documentation**: [electronics-store-backend/README.md](electronics-store-backend/README.md)
+
+## 🎨 Frontend Applications (Coming Soon)
+
+### Admin Dashboard
+- **Technology**: React.js with Next.js / Angular
+- **Features**: Order Management, Product Catalog, User Management, Analytics
+- **Security**: Role-based access control, JWT integration
+
+### Customer Interface  
+- **Technology**: React.js / Vue.js with responsive design
+- **Features**: Product Catalog, Shopping Cart, Order Tracking, User Profile
+- **Performance**: SEO optimized, fast loading, mobile-first
+
+### Mobile Application
+- **Technology**: React Native / Flutter
+- **Features**: Native mobile experience, push notifications, offline support
+- **Platforms**: iOS and Android support
 
 ## 🚀 Getting Started
 
